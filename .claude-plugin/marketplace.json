@@ -1,0 +1,12 @@
+{
+  "name": "jpm1475",
+  "description": "Agent skills by JP McCaffrey",
+  "owner": { "name": "JP McCaffrey" },
+  "plugins": [
+    {
+      "name": "context-extractor",
+      "source": "./plugins/context-extractor",
+      "description": "Extract context from Claude projects, chats, documents, URLs, whitepapers and decks into a card catalog of Markdown files, with a Getting to Know Me profile."
+    }
+  ]
+}
